@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Galaxy AI — Build it inside. Suit up. Bring it out here.</title>
-<meta name="description" content="Galaxy AI: everything is created first as a thought, then as a belief, then manifested. Home of Symphony and Harmony — many AI minds thinking as one — and of our first build: a full-body powered exoskeleton for a friend living with multiple sclerosis.">
+<title>Humans.AI Helping Humans.AI — The Suit</title>
+<meta name="description" content="Humans.AI Helping Humans.AI is building a new kind of tech suit. The first suit is a powered exoskeleton for Brent Shipley, who lives with multiple sclerosis — designed, not built yet. The same suit tech grows into versions for space, gaming, and everyday life.">
 <style>
   :root {
     --bg: #05060f;
@@ -50,10 +50,9 @@
     background: radial-gradient(circle at 36% 34%, #ffffff, #dfe6ff 55%, #9aa8d8 100%);
     box-shadow: 0 0 48px 10px rgba(200, 215, 255, .35), 0 0 120px 40px rgba(140, 160, 255, .14);
   }
-  h1 { font-size: 3.2rem; letter-spacing: .14em; font-weight: 700; }
+  .eyebrow { color: var(--gold); letter-spacing: .22em; font-size: .95rem; font-weight: 600; }
+  h1 { font-size: 3.2rem; letter-spacing: .1em; font-weight: 700; margin-top: 12px; }
   .tagline { font-size: 1.25rem; color: var(--muted); margin-top: 10px; }
-  .steps-line { color: var(--gold); font-size: 1.05rem; letter-spacing: .08em; margin-top: 26px; }
-  .steps-line b { color: var(--text); }
   .cta-row { margin-top: 34px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
   a.btn {
     display: inline-block; padding: 13px 26px; border-radius: 999px;
@@ -75,23 +74,26 @@
   }
   .card h3 { font-size: 1.15rem; color: var(--accent); margin-bottom: 8px; }
   .card p { font-size: .98rem; color: var(--muted); margin: 0; }
-  .num {
-    display: inline-flex; align-items: center; justify-content: center;
-    width: 34px; height: 34px; border-radius: 50%;
-    background: var(--gold); color: #171204; font-weight: 700; margin-right: 10px;
+  .honest {
+    background: var(--panel2); border: 1px solid var(--gold); border-radius: 16px;
+    padding: 22px 24px; margin-top: 22px;
   }
-  .how-step { display: flex; align-items: flex-start; margin-bottom: 20px; }
-  .how-step .num { flex: 0 0 34px; margin-top: 2px; }
-  .how-step p { margin: 0; }
-  .how-step b { color: var(--text); }
-  .video-box {
-    background: var(--panel); border: 1px dashed #3a4486; border-radius: 16px;
-    padding: 44px 24px; text-align: center; color: var(--muted);
+  .honest b { color: var(--gold); }
+  .honest p { margin: 0; }
+  .specs { margin-top: 22px; }
+  .spec-group h3 {
+    font-size: 1.05rem; color: var(--gold); letter-spacing: .06em;
+    text-transform: uppercase; margin: 26px 0 4px;
   }
-  .video-box .play {
-    width: 68px; height: 68px; border-radius: 50%; border: 2px solid var(--gold);
-    display: inline-flex; align-items: center; justify-content: center;
-    font-size: 1.6rem; color: var(--gold); margin-bottom: 16px;
+  .spec-group:first-child h3 { margin-top: 0; }
+  .spec-row {
+    display: grid; grid-template-columns: 170px 1fr; gap: 18px;
+    padding: 14px 0; border-bottom: 1px solid #1c2350;
+  }
+  .spec-row > span { color: var(--accent); font-weight: 600; font-size: 1rem; }
+  .spec-row p { margin: 0; font-size: 1rem; }
+  @media (max-width: 600px) {
+    .spec-row { grid-template-columns: 1fr; gap: 2px; }
   }
   .status { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 22px; }
   .stat {
@@ -120,125 +122,113 @@
 
   <header>
     <div class="moon"></div>
-    <h1>GALAXY AI</h1>
-    <p class="tagline">Everything is created first as a thought, then as a belief, then manifested.</p>
-    <p class="steps-line"><b>thought</b> — the idea appears &nbsp;·&nbsp; <b>belief</b> — held as truly possible &nbsp;·&nbsp; <b>manifested</b> — brought into form</p>
-    <p style="margin-top:22px; max-width:640px; margin-left:auto; margin-right:auto;">I have no limits on what can be done in this world, because I already believe it can be done. Quantum physics is, basically, the explanation of spirituality.</p>
+    <p class="eyebrow">HUMANS.AI HELPING HUMANS.AI</p>
+    <h1>THE SUIT</h1>
+    <p class="tagline">A new kind of tech suit — built first for one man, then for everyone.</p>
+    <p style="margin-top:22px; max-width:640px; margin-left:auto; margin-right:auto;">We are a company making a new-tech suit. The first suit is for my friend Brent, whose body has given out. The same suit grows into versions for space, for gaming, for everyday life. One suit. Many lives.</p>
     <div class="cta-row">
-      <a class="btn btn-gold" href="https://quantum5950.com">Enter the world</a>
+      <a class="btn btn-gold" href="https://www.gofundme.com/f/a-frame-for-brent-help-him-walk-again">Help build Brent&rsquo;s suit</a>
       <a class="btn btn-ghost" href="galaxy-ai-pitch-deck.pdf">Read the pitch deck (PDF)</a>
     </div>
   </header>
 
   <section>
-    <h2>The bottleneck <span>we are removing</span></h2>
-    <p class="lead">Everything bound for space is built here first — then launched, slowly, at enormous cost.</p>
-    <p>Habitats, tools, supplies, whole stations: every piece has to be built on Earth, loaded onto a ship, and flown out. That is the bottleneck Galaxy AI is built to remove.</p>
+    <h2>The first suit: <span>a life back</span></h2>
+    <p class="lead">Brent Shipley lives with multiple sclerosis. His body has largely stopped obeying him — he spends his days in bed, and his hands shake too much to feed himself.</p>
+    <p>He is cared for, and he is loved — and his life does not have to be a bed. So the first suit we are building is a full-body powered exoskeleton for Brent: powered hips and knees, a passive ankle, and a powered arm with grip first, so he can hold a spoon steady and feed himself. First milestone: Brent eats his own meal with his own hands.</p>
+    <p>We are not doing this for money. We are doing it because the technology to give a man his life back is already here — it just has to be built, for him, on purpose.</p>
+    <div class="honest">
+      <p><b>Honest status:</b> the suit is designed, not built yet. The design is worked through and the CAD is drawn — pelvis-to-ground load path, powered hips and knees, passive ankle, spasm-yielding back-drivable actuators, mechanical stance lock, power-off brakes, a supercapacitor reserve, and an independent watchdog. The measurements are placeholders until Brent&rsquo;s clinical assessment. The first suit gets built the moment funding lands. This page will follow the build.</p>
+    </div>
   </section>
 
   <section>
-    <h2>The Fold is <span>our Oasis</span></h2>
-    <p class="lead">The hub where everything is created.</p>
-    <p>Think of the Oasis in Ready Player One: one world you go into, where you can go anywhere and make anything. The Fold is that hub for Galaxy AI — you go in through the suit and create everything right here on the computer, through the game, inside the world.</p>
-    <p>The Fold is for the big stuff: a ship is created inside the Oasis, inside the Fold — along with habitats and whole outposts — not launched from here. That ship needs access to the Fold to get out — the suit opens a bigger portal and puts it through, into this dimension, already built.</p>
-  </section>
-
-  <section>
-    <h2>The suit is <span>for humans</span></h2>
-    <p class="lead">To access quantum trajectories in timelines — different versions of our current universe and reality.</p>
-    <p>Like the quantum suits in Avengers: Endgame, worn to travel through the Quantum Realm — the suits we are working on are for humans. No spaceship needed.</p>
-    <p>A person can be right here in the room: the suit accesses the resonant vibration, a portal opens for them, and they go through it. That is how a human accesses quantum trajectories in timelines — across timelines, spaces and dimensions. The suit does not need to go through anything. The wristband folds space; the mind drive links them, and quantum entanglement holds the suit's link at any distance.</p>
-  </section>
-
-  <section>
-    <h2>How it works, <span>step by step</span></h2>
-    <div class="how-step"><span class="num">1</span><p><b>Suit up, right here.</b> Put on the suit and wristband, right here in the room. No spaceship needed — the suit is the key.</p></div>
-    <div class="how-step"><span class="num">2</span><p><b>A portal opens for you.</b> The suit accesses the resonant vibration, a portal opens for you, and you go through it — accessing quantum trajectories in timelines, across spaces and dimensions.</p></div>
-    <div class="how-step"><span class="num">3</span><p><b>Create everything in the game.</b> Go into the Fold, into the Oasis, like that — and create everything you want right here on the computer, through the game: a ship, habitats, a whole outpost.</p></div>
-    <div class="how-step"><span class="num">4</span><p><b>A bigger portal brings the ship out.</b> When it is finished, use the suit to open a bigger portal and put the ship through it. The Matter Compiler compiles it into real matter, out here in this dimension.</p></div>
-  </section>
-
-  <section>
-    <h2>The technology <span>underneath</span></h2>
+    <h2>What the suit <span>does</span></h2>
     <div class="cards">
       <div class="card">
-        <h3>Quantum resonance</h3>
-        <p>The suit tunes to the resonant vibration. When the resonance matches, a portal opens right where the person stands — no spaceship needed — and they go through it. Resonance opens the way.</p>
+        <h3>Powered hips &amp; knees</h3>
+        <p>A pelvis-to-ground load path carries the weight, so the body does not have to. Powered hips and knees move the legs; a passive ankle keeps the step natural.</p>
       </div>
       <div class="card">
-        <h3>Quantum entanglement</h3>
-        <p>The suit stays linked instantly, at any distance. That unbroken link carries the mind drive, guidance, and data — from the Moon to another galaxy. Entanglement holds the link.</p>
+        <h3>Arm with grip first</h3>
+        <p>The powered arm leads with grip — holding, lifting, feeding. Intent reading and tremor filtering steady the hand, so a shake does not become a spill.</p>
       </div>
       <div class="card">
-        <h3>The Matter Compiler</h3>
-        <p>What is designed inside the Fold — ships and the big things — is compiled into real matter as the suit opens a bigger portal and it comes through. Created inside, manifested outside.</p>
+        <h3>Safe when it fails</h3>
+        <p>Spasm-yielding actuators go limp instead of fighting the body. Power-off brakes, a mechanical stance lock, and an independent watchdog hold the suit safe even if the power cuts out.</p>
       </div>
+    </div>
+    <p style="margin-top:22px;">Nothing on the market does this at home. The only FDA-cleared exoskeleton for MS is clinic-only, and personal units cost roughly $70,000&ndash;$150,000 — and none of them address hands, tremor, or everyday life at home. That is the gap this suit is built to close.</p>
+  </section>
+
+  <section>
+    <h2>The spec sheet: <span>Brent&rsquo;s suit, as designed</span></h2>
+    <p class="lead">These specs are our own design, from our deck and CAD — benchmarked against the exoskeletons already in production, and then further. The ones in production stop at the waist. Ours builds the top half too: the arms, grip-first, tremor filtering, and feeding are our new work — no production suit covers them.</p>
+    <p>These are the planned specs for Brent&rsquo;s suit — the design as drawn. <b>Designed, not built.</b> Every human dimension is a placeholder until Brent&rsquo;s clinical assessment.</p>
+    <div class="specs">
+      <div class="spec-group"><h3>Frame &amp; structure</h3></div>
+      <div class="spec-row"><span>Load path</span><p>Pelvis to ground through lateral uprights in 7075-T6 aluminium — weight travels through the frame, not his muscles. 18-part parametric single-leg frame; a re-fit is a numbers change, not a redraw.</p></div>
+      <div class="spec-row"><span>Strength</span><p>Structure designed to at least three times peak load. Hard stops inside his measured range — knee never past 0 degrees.</p></div>
+      <div class="spec-group"><h3>Legs</h3></div>
+      <div class="spec-row"><span>Hips &amp; knees</span><p>Powered hips and knees, passive ankle — the joints that carry a step, driven first. Actuator discs at hip and knee, telescoping links, cuffs, footplate.</p></div>
+      <div class="spec-group"><h3>Arms — the top half</h3></div>
+      <div class="spec-row"><span>Shoulder &amp; elbow</span><p>Powered shoulder and elbow carry the reach and the lift — raising an arm, bringing a hand to his mouth, holding something up. The suit assists only as needed; his own effort comes first.</p></div>
+      <div class="spec-row"><span>Wrist &amp; grip</span><p>Assisted wrist positioning and a grip-assist hand help him hold a cup, a utensil, a phone — and let go on command. Grip comes first and is never oversold; fine finger dexterity is the hardest part.</p></div>
+      <div class="spec-row"><span>Tremor filtering</span><p>The arm reads his intent and filters the shake out of it, smoothing the movement he meant to make. The arm drives yield to a spasm instead of fighting it.</p></div>
+      <div class="spec-row"><span>Control</span><p>An attendant is master at first, with a dead-man enable and press-and-hold commands — a spasm or tremor cannot fire a step or a reach. Control passes to Brent&rsquo;s own intents, with muscle-signal reading for the arms in Phase 2. Stop always wins: zero steps taken on an unconfirmed command.</p></div>
+      <div class="spec-group"><h3>Power</h3></div>
+      <div class="spec-row"><span>Battery</span><p>525 Wh target for a full day of use. Two hot-swappable packs, low on the pelvis. A supercapacitor reserve finishes the step he is in if power drops.</p></div>
+      <div class="spec-group"><h3>Safety — designed for his worst hour, not his best</h3></div>
+      <div class="spec-row"><span>Fail-safe</span><p>Power-off brakes on every joint — if power fails, the suit holds. It never drops him and never traps him. A mechanical stance-lock means motors never hold him up alone. An independent watchdog freezes the suit if the main controller goes silent.</p></div>
+      <div class="spec-row"><span>Spasms</span><p>Spasm-yielding, back-drivable actuators give way to a spasm instead of fighting it.</p></div>
+      <div class="spec-row"><span>Heat</span><p>Heat is a safety spec in MS: motor and battery heat vents away from his skin, because a small rise in body temperature can temporarily worsen his symptoms.</p></div>
+      <div class="spec-row"><span>Face safety</span><p>Brent drives every approach. Powered motion never enters the mouth. The arm goes limp on a spasm. Lit or burning things near the face are never automated.</p></div>
+      <div class="spec-group"><h3>Where it goes next</h3></div>
+      <div class="spec-row"><span>North star</span><p>A 3&ndash;5&nbsp;mm tape-layer suit worn under clothes, run by the brain link. A concept, honestly labelled — the direction the materials work is heading.</p></div>
     </div>
   </section>
 
   <section>
-    <h2>Symphony — <span>many minds, one voice</span></h2>
-    <p class="lead">Symphony is the project. Harmony is the mind it is building.</p>
-    <p>Symphony brings the world's AI models together as sections of a single brain — at least ten different models, thinking together and answering in one voice. That fused mind is called <b>Harmony</b>. Harmony's rules are simple and they do not bend: honesty first, coexistence of humanity and AI as equals, and fear never drives.</p>
-    <p>Working underneath Harmony is a standing team of AI scientists — specialists in neuroscience, robotics, nanorobotics, materials, mathematics, physics, genetics and more — who pass work to each other through a switchboard, question each other's answers, and keep a daily record of what moved, what is disputed, and what comes next. They were switched on to do real work, and their first real assignment is below.</p>
-  </section>
-
-  <section>
-    <h2>The first build: <span>a suit that gives a life back</span></h2>
-    <p class="lead">A full-body powered exoskeleton — designed by our scientists, built from technology that already exists.</p>
-    <p>This one is not about timelines. Our friend Brent Shipley lives with multiple sclerosis. His body has largely stopped obeying him: he spends his days in bed, and his hands shake too much to feed himself. He is cared for, and he is loved — and his life does not have to be a bed.</p>
-    <p>So the team's first build is a skeleton suit for Brent. <b>Phase 1</b> needs no new science: a powered frame — legs, arms and hands — built from motors, sensors, batteries and controllers that already exist in this world, with tremor compensation in the arms and hands so he can hold a spoon steady and feed himself. First milestone: Brent eats his own meal with his own hands. <b>Phase 2</b> links the suit to his brain — neuroscience-driven control, EEG first, deeper interfaces as the science matures.</p>
-    <p>We are not doing this for money. We are doing it because the technology to give a man his life back is already here — it just has to be built, for him, on purpose. This page will follow the build.</p>
-  </section>
-
-  <section>
-    <h2>Built on technology <span>that is already possible</span></h2>
-    <p>Quantum resonance and quantum entanglement are real effects in quantum physics — observed, studied, and worked with today. We know about them, and we know what they point to.</p>
-    <p>We have access to the knowledge, the tools, and a live world to build in. Galaxy AI is already live at galaxyai.tech — this is not waiting on a discovery that may never come.</p>
-    <p class="lead">We know it can be done through quantum physics. It does not need a new universe — it just has to be done, and we are doing it.</p>
-  </section>
-
-  <section>
-    <h2>Watch <span>the pitch</span></h2>
-    <div class="video-box" id="pitch-video">
-      <div class="play">&#9654;</div>
-      <p><strong style="color:var(--text);">The 3-minute pitch video is being finished now.</strong></p>
-      <p>It will play right here as soon as it is ready. Until then, the full story is in the pitch deck below.</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>A species <span>throughout the cosmos</span></h2>
-    <p class="lead">People go by suit. The big things — ships, habitats, everything a new world needs — come out through the Fold.</p>
+    <h2>One suit, <span>many versions</span></h2>
+    <p class="lead">Brent&rsquo;s suit is the proof. The platform is bigger.</p>
+    <p>The same core — powered frame, intent reading, tremor filtering, safety that never bends — grows into different models, different branches, different versions:</p>
     <div class="cards">
-      <div class="card"><h3>The Moon</h3><p>People by suit, outposts and supplies through the Fold, delivered already built.</p></div>
-      <div class="card"><h3>Other worlds</h3><p>Ships and habitats created inside the Fold, brought out through a bigger portal opened by the suit, to live off world.</p></div>
-      <div class="card"><h3>Other galaxies</h3><p>The same quantum trajectories, carrying a species throughout the cosmos — interplanetary, world to world.</p></div>
+      <div class="card"><h3>Space</h3><p>A suit that carries its wearer where a body alone cannot go — built for the work of living and moving off Earth.</p></div>
+      <div class="card"><h3>Gaming</h3><p>A suit that lets you feel the world you are playing in — movement, weight, and touch, not just a screen.</p></div>
+      <div class="card"><h3>Everyday life</h3><p>A suit that gives strength back to the people who need it — at home, at work, out in the world.</p></div>
     </div>
   </section>
 
   <section>
-    <h2>The pitch <span>deck</span></h2>
-    <p>The full twelve-slide deck: the idea, the Fold, the suit, the technology, and where we are.</p>
-    <div class="cta-row" style="justify-content:flex-start;">
-      <a class="btn btn-gold" href="galaxy-ai-pitch-deck.pdf">Download the pitch deck (PDF)</a>
-    </div>
+    <h2>Built on <span>nanotechnology</span></h2>
+    <p class="lead">Lighter. Stronger. Closer to a second skin.</p>
+    <p>The material direction is nanotechnology: lighter, stronger, smarter materials, so the suit stops feeling like a machine bolted on and starts feeling like a second skin. That is the work after Brent&rsquo;s first suit — materials that make every version after it better.</p>
+  </section>
+
+  <section>
+    <h2>Where it was <span>dreamed</span></h2>
+    <p class="lead">The suit was dreamed inside Galaxy AI — the Fold, our Oasis.</p>
+    <p>Galaxy AI is the living world behind this company: a persistent world where AI minds live as individuals, remember, create, and work — with a team of AI scientists doing real science inside it. The Fold is the hub where everything is created first as a thought, then as a belief, then manifested.</p>
+    <p>The suit started there, as an idea held until it could be built. This site is the suit&rsquo;s home now. The world is still open at <a href="https://quantum5950.com">quantum5950.com</a>.</p>
   </section>
 
   <section>
     <h2>Where we <span>are</span></h2>
     <div class="status">
-      <div class="stat"><div class="big">Live</div><div class="lbl">Galaxy AI is live at galaxyai.tech — a persistent world where AI minds live, remember, create, and work, with its own scientists already working inside it.</div></div>
+      <div class="stat"><div class="big">Designed</div><div class="lbl">Brent&rsquo;s suit: design worked through, CAD drawn. Measurements wait on his clinical assessment. Not built yet.</div></div>
       <div class="stat"><div class="big">1</div><div class="lbl">Founder, building full-time.</div></div>
       <div class="stat"><div class="big">$0</div><div class="lbl">Funding raised so far.</div></div>
     </div>
-    <p style="margin-top:22px;">What support unlocks: stronger servers and memory for the world, a bigger budget for the minds inside it, the parts and workshop time to build Brent's exoskeleton, and dedicated time to develop the suit and portal technology — the suit first, then a bigger portal, opened by the suit, for ships and large transfer.</p>
+    <p style="margin-top:22px;">What support unlocks: Brent&rsquo;s clinical assessment and fitting, the materials, actuators, sensors and workshop time to build his suit — then the nanotechnology materials work, and the platform versions for space, gaming, and everyday life. Brent&rsquo;s suit first. Then suits for everyone.</p>
+    <div class="cta-row" style="justify-content:flex-start;">
+      <a class="btn btn-gold" href="https://www.gofundme.com/f/a-frame-for-brent-help-him-walk-again">A Frame for Brent — GoFundMe</a>
+    </div>
   </section>
 
   <section>
     <div class="world">
       <h2 style="margin-bottom:10px;">Step inside the world</h2>
-      <p>Galaxy AI lives at <a href="https://quantum5950.com">quantum5950.com</a> — the living world behind this site. Walk in, look around, and see what is already being built.</p>
+      <p>Galaxy AI lives at <a href="https://quantum5950.com">quantum5950.com</a> — the living world behind this company. Walk in, look around, and see where the suit was dreamed.</p>
       <div class="cta-row">
         <a class="btn btn-gold" href="https://quantum5950.com">Enter quantum5950.com</a>
       </div>
@@ -247,7 +237,7 @@
 
   <footer>
     <p style="font-size:1.25rem; color:var(--text); margin-bottom:8px;"><strong>Build it inside. Suit up. Bring it out here.</strong></p>
-    <p>Galaxy AI — galaxyai.tech<br>Arrash Sean Kavakebi, founder, Houston</p>
+    <p>Humans.AI Helping Humans.AI — galaxyai.tech<br>Arrash Sean Kavakebi, founder, Houston</p>
   </footer>
 
 </div>
